@@ -37,7 +37,6 @@ function Contact() {
 
         <div className="row">
 
-          {/* Contact Information */}
           <div className="col-md-5 mb-4">
             <div className="bg-dark text-white p-4 rounded h-100">
 
@@ -58,7 +57,6 @@ function Contact() {
             </div>
           </div>
 
-          {/* Contact Form */}
           <div className="col-md-7">
             <div className="card shadow p-4">
 
@@ -111,7 +109,7 @@ function Contact() {
 
         </div>
 
-        {/* Follow Us on Social Media */}
+        
         <div className="bg-dark text-white text-center p-5 rounded mt-5">
 
           <h2 className="fw-bold text-warning mb-2">

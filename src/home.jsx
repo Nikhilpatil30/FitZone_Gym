@@ -38,7 +38,7 @@ function Home() {
           </button>
         </div>
 
-        {/* Why Choose FitZone */}
+        
         <div className="container py-5">
 
           <h2 className="text-center fw-bold text-warning mb-4">
@@ -77,7 +77,7 @@ function Home() {
           </div>
         </div>
 
-        {/* Membership Plans */}
+        
         <div className="container-fluid py-5"
           style={{ backgroundColor: "#111827" }}>
 
@@ -152,7 +152,7 @@ function Home() {
                 </div>
               </div>
 
-              {/* Premium Plan */}
+              
               <div className="col-md-4 mb-4">
                 <div className="card shadow h-100"
                   style={{ backgroundColor: "#374151", color: "white" }}>

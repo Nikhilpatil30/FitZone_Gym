@@ -86,7 +86,6 @@ function About() {
         </div>
       </div>
 
-      {/* Gallery Section - 2 Images */}
       <div className="container py-5">
         <h2 className="text-center fw-bold mb-4 text-danger">
           Inside FitZone
@@ -98,7 +97,7 @@ function About() {
             <img
               src="/img/gym1.jpg"
               className="img-fluid rounded shadow w-100"
-              alt="FitZone Gym image 1"
+              alt="FitZone Gym"
               style={{ height: "350px", objectFit: "cover" }}
             />
           </div>
@@ -107,7 +106,7 @@ function About() {
             <img
               src="/img/gym4.jpg"
               className="img-fluid rounded shadow w-100"
-              alt="FitZone Gym image 2"
+              alt="FitZone Gym"
               style={{ height: "350px", objectFit: "cover" }}
             />
           </div>
@@ -115,7 +114,6 @@ function About() {
         </div>
       </div>
 
-      {/* Our Achievements Section */}
       <div className="container-fluid bg-dark text-white py-5">
         <div className="container">
           <h2 className="text-center fw-bold text-warning mb-2">
